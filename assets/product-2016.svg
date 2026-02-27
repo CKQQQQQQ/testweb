@@ -1,0 +1,9 @@
+<svg width="640" height="420" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="24" fill="#F2DFC8"/>
+  <circle cx="214" cy="212" r="126" fill="#B65D2D"/>
+  <circle cx="214" cy="212" r="88" fill="#D88244"/>
+  <rect x="360" y="78" width="200" height="264" rx="20" fill="#fff"/>
+  <text x="386" y="142" fill="#7C3A1B" font-size="36" font-family="PingFang SC, Microsoft YaHei, sans-serif">2016</text>
+  <text x="386" y="190" fill="#4A2813" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif">醇厚陈香</text>
+  <text x="386" y="246" fill="#A25C2D" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">100g</text>
+</svg>

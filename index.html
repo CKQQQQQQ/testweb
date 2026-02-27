@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>柑岳陈皮 | 新会陈皮高端独立站</title>
+    <meta name="description" content="柑岳陈皮，专注新会核心产区陈皮。现代审美电商落地页，支持在线咨询与快速下单。" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a href="#" class="logo">GAN YUE · 柑岳陈皮</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="切换菜单">☰</button>
+        <nav id="mainNav">
+          <a href="#products">产品</a>
+          <a href="#advantage">优势</a>
+          <a href="#about">品牌</a>
+          <a href="#contact">联系</a>
+        </nav>
+        <a href="#order" class="button small">立即购买</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="assets/hero-chenpi.svg" alt="新会陈皮主视觉" class="hero-bg" />
+        <div class="hero-mask"></div>
+        <div class="container hero-content">
+          <p class="hero-tag">XINHUI AGED PEEL · CORE ORIGIN</p>
+          <h1>参考高端能源品牌视觉，重做新会陈皮独立站</h1>
+          <p>
+            以深色沉浸式视觉 + 清晰转化路径打造品牌官网。页面聚焦产品力、工艺力、信任力，支持快速成交。
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#products">查看产品矩阵</a>
+            <a class="button ghost" href="#about">了解品牌故事</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section stats">
+        <div class="container stat-grid">
+          <article><h2>12,000+</h2><p>累计服务家庭</p></article>
+          <article><h2>62%</h2><p>年复购率</p></article>
+          <article><h2>180+</h2><p>企业礼赠客户</p></article>
+          <article><h2>48h</h2><p>最快发货时效</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="products">
+        <div class="container">
+          <div class="section-head">
+            <p>PRODUCTS</p>
+            <h2>年份分级 · 即买即饮与收藏并存</h2>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <img src="assets/product-2019.svg" alt="2019轻陈清香装" />
+              <div class="card-body">
+                <h3>2019 轻陈清香装</h3>
+                <p>柑香明亮，适合新手日常泡饮。</p>
+                <strong>¥168 / 100g</strong>
+              </div>
+            </article>
+            <article class="card featured">
+              <img src="assets/product-2016.svg" alt="2016陈香醇厚装" />
+              <div class="card-body">
+                <h3>2016 陈香醇厚装</h3>
+                <p>主推款，香气与口感平衡，办公室常备。</p>
+                <strong>¥298 / 100g</strong>
+              </div>
+            </article>
+            <article class="card">
+              <img src="assets/product-2012.svg" alt="2012老树珍藏装" />
+              <div class="card-body">
+                <h3>2012 老树珍藏装</h3>
+                <p>药香沉稳，适合收藏与高端礼赠。</p>
+                <strong>¥568 / 100g</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark" id="advantage">
+        <div class="container split">
+          <div>
+            <p>ADVANTAGE</p>
+            <h2>产地 + 工艺 + 仓储，三重保障</h2>
+          </div>
+          <ul>
+            <li><span>01</span> 核心产区圈枝柑，批次可追溯。</li>
+            <li><span>02</span> 手工开皮，自然生晒，减少机器烘干损耗。</li>
+            <li><span>03</span> 年份分仓管理，恒温恒湿，定期巡检。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="order">
+        <div class="container order">
+          <div>
+            <p>ORDER NOW</p>
+            <h2>在线预订</h2>
+            <p>选择规格与数量，系统自动计算预计金额。提交后客服将联系确认。</p>
+          </div>
+          <form id="orderForm" class="order-form">
+            <label>规格</label>
+            <select id="productSelect">
+              <option value="168">2019 轻陈清香装（¥168/100g）</option>
+              <option value="298" selected>2016 陈香醇厚装（¥298/100g）</option>
+              <option value="568">2012 老树珍藏装（¥568/100g）</option>
+            </select>
+            <label>数量（份）</label>
+            <input id="quantity" type="number" min="1" value="1" />
+            <p>当前库存：<span id="stockCount">56</span> 份</p>
+            <p class="amount">预计金额：<span id="totalPrice">¥298</span></p>
+            <button class="button" type="submit">提交预订</button>
+            <p id="formMessage" class="form-msg" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container section-head">
+          <p>ABOUT BRAND</p>
+          <h2>柑岳陈皮：让传统农产拥有现代品牌表达</h2>
+          <p>我们参考国际品牌官网的信息层级，让用户在 30 秒内了解产品价值并完成咨询决策。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="container footer">
+        <p>© 2026 柑岳陈皮 GAN YUE</p>
+        <p>service@ganyue.com · 400-888-6622</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

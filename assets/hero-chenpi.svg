@@ -1,0 +1,22 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C120B"/>
+      <stop offset="1" stop-color="#4D2309"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 120) rotate(140) scale(430 300)">
+      <stop stop-color="#FFB34F" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFB34F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect width="1200" height="760" fill="url(#sun)"/>
+  <circle cx="310" cy="410" r="210" fill="#C76626"/>
+  <circle cx="310" cy="410" r="168" fill="#E58C3F"/>
+  <circle cx="310" cy="410" r="132" fill="#F6B265"/>
+  <g opacity="0.25">
+    <path d="M0 620C120 560 220 570 320 610C420 650 560 670 720 600C850 544 980 532 1200 610V760H0V620Z" fill="#B85D28"/>
+  </g>
+  <text x="620" y="360" fill="#FFE8C9" font-size="58" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">新会陈皮 · 八年陈化</text>
+  <text x="620" y="430" fill="#FFD2A3" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif">阳光生晒  /  产地直发  /  可溯源码</text>
+</svg>

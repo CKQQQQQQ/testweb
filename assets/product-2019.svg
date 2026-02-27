@@ -1,0 +1,9 @@
+<svg width="640" height="420" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="24" fill="#F8E7D3"/>
+  <circle cx="214" cy="212" r="126" fill="#E28A42"/>
+  <circle cx="214" cy="212" r="88" fill="#F4B26A"/>
+  <rect x="360" y="78" width="200" height="264" rx="20" fill="#fff"/>
+  <text x="386" y="142" fill="#8E4A1F" font-size="36" font-family="PingFang SC, Microsoft YaHei, sans-serif">2019</text>
+  <text x="386" y="190" fill="#5A3115" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif">清香新皮</text>
+  <text x="386" y="246" fill="#A25C2D" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">100g</text>
+</svg>
